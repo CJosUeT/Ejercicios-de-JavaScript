@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo Ejecicios de JavaScript</title>
+    <!--Hecho por Josue Daza Duran-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <script src="js/main.js"></script>
+    <div>
+        <h1>Ejercicios de JavaScript </h1>
+        <h2>A que área desea ir?</h2>
+        <a href="#ma">Área de Medio Ambiente</a>
+        <a href="#areade">Área de Astronomía </a>
+        <a href="#areades">Área de Salud</a>
+    </div>
+    <div>
+        <h2 id="ma">Área de Medio Ambiente</h2>
+        <p>IF - Clasificación de calidad del aire (AQI) <button onclick="aqi()">Ingresar el valor AQI</button></p>
+        <p>FOR - Registrar niveles de ruido ambiental <button onclick="ruido()">Ingresar número de mediciones</button>
+        </p>
+        <p>WHILE - Contar focos de calor (posibles incendios) <button onclick="focos()">Ingresar temperatura</button>
+        </p>
+        <p>SWITCH - Clasificación del tipo de residuo <button onclick="residuo()">Ingresar codigo</button></p>
+        <p>DO WHILE - Monitoreo de niveles del río <button onclick="moni()">Ingresar datos.</button></p>
+        <h3>Clasificacion del aire : <p id="aire"> </p>
+        </h3>
+        <h3>Ruido ambiental : dB: <p id="db"> </p> y promedio : <p id="promedio"> </p>
+        </h3>
+        <h3>Focos de calor : Superaron 45° fueron <p id="temp"> </p>
+        </h3>
+        <h3>Tipo de residuo : <p id="res"> </p>
+        </h3>
+        <h3>Niveles del rio : Alerta el rio supero los 3m con <p id="rio"> </p>
+        </h3>
+    </div>
+    <div>
+        <h2 id="areade">Area de Astronomia</h2>
+        <p>IF - Clasificación de brillo estelar <button onclick="bri()">Ingresar magnitud</button></p>
+        <p>FOR - Registrar distancias de planetas <button onclick="ruido()">Ingresar distancias</button>
+        </p>
+        <p>WHILE - Contar cráteres lunares grandes <button onclick="focos()">Ingresar diametros</button>
+        </p>
+        <p>SWITCH - Identificar cuerpo celeste <button onclick="residuo()">Ingresar codigo</button></p>
+        <p>DO WHILE - Registro de niveles de luz <button onclick="moni()">Ingresar datos.</button></p>
+
+        <h3>Clasificacion del Brillo estelar :<p id="brilo"> </p>
+        </h3>
+        <h3>Distancia de planetas : <p id="dp"> </p>
+        </h3>
+        <h3>Crateres lunares : Superaron 50km fueron <p id="ct"> </p>
+        </h3>
+        <h3>Tipo de cuerpo celeste : <p id="cc"> </p>
+        </h3>
+        <h3>Niveles de Luz : la noche es profunda <p id="ndl"> </p>
+        </h3>
+    </div>
+    <div>
+        <h2 id="areades">Area de Salud</h2>
+        <p>IF - Clasificación de presión arterial <button onclick="pres()">Ingresar presiones</button></p>
+        <p>FOR - Registrar temperatura de varios pacientes <button onclick="temp()">Ingresar datos</button>
+        </p>
+        <p>WHILE - Contar pacientes con fiebre <button onclick="fieb()">Ingresar temperaturas</button>
+        </p>
+        <p>SWITCH - Clasificación de TRIAGE <button onclick="tipo()">Ingresar codigo</button></p>
+        <p>DO WHILE - Repetir mediciones de saturación SpO2 <button onclick="medi()">Ingresar datos.</button></p>
+
+        <h3>Clasificacion de presion arterial :<p id="presiar"> </p>
+        </h3>
+        <h3>Temperatura de pacientes promedio es : <p id="temppr"> </p>
+        </h3>
+        <h3>Pacientes con fiebre, Mayores o iguales a 38° fueron :  <p id="fie"> </p>
+        </h3>
+        <h3>Clasificacion de triage  : <p id="triag"> </p>
+        </h3>
+        <h3>Mediciones de Saturacion  :<p id="mds"> </p>
+        </h3>
+    </div>
+
+</body>
+
+</html>
